@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduHub Learning | Java Backend + UI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app-shell">
+  <header class="hero">
+    <div class="brand-row">
+      <div class="logo">EH</div>
+      <div>
+        <h1 id="company-name">EduHub Learning</h1>
+        <p class="anthem" id="company-anthem">Rise with logic, lead with science.</p>
+      </div>
+    </div>
+    <p id="company-mission"></p>
+    <div class="segment-pills" id="segments"></div>
+  </header>
+
+  <nav class="top-nav" aria-label="Main navigation">
+    <button class="tab active" data-target="who">Who we are</button>
+    <button class="tab" data-target="aim">Aim</button>
+    <button class="tab" data-target="subjects">Subjects</button>
+    <button class="tab" data-target="merits">Merits</button>
+    <button class="tab" data-target="contact">Contact</button>
+  </nav>
+
+  <main class="content-card">
+    <section id="who" class="panel active">
+      <h2>Who we are</h2>
+      <p>
+        EduHub is a student-first learning company for Standard 8-10 and 10-12, focused on Maths and Science.
+        We are building a trusted platform like top EdTech brands, with strong mentoring and structured outcomes.
+      </p>
+    </section>
+
+    <section id="aim" class="panel">
+      <h2>Aim</h2>
+      <div class="grid-two">
+        <article>
+          <h3>Current</h3>
+          <p>Support 1,000 concurrent learners with stable classes, tests, and analytics.</p>
+        </article>
+        <article>
+          <h3>Future</h3>
+          <p>Scale to 1-2 lakh users using Java microservices, autoscaling, cache, and CDN on GCP/AWS/Azure.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="subjects" class="panel">
+      <h2>Subjects & Year Plans</h2>
+      <p>Choose Maths, Science, or both. Course cards are loaded from Java backend APIs.</p>
+      <div id="course-grid" class="course-grid"></div>
+    </section>
+
+    <section id="merits" class="panel">
+      <h2>Merits</h2>
+      <ul>
+        <li>Java backend ready for payment gateway and third-party API integration.</li>
+        <li>UI tabs for fast navigation and student-friendly readability.</li>
+        <li>Timeline-based fee structure for crash, 6-month, and 12-month plans.</li>
+      </ul>
+      <h3>Payment API readiness</h3>
+      <p>Sample endpoint available: <code>POST /api/payments/create-order</code> to integrate Razorpay/Stripe/PayU.</p>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Contact & Enrollment</h2>
+      <form id="inquiry-form" class="form-grid">
+        <input name="studentName" placeholder="Student name" required />
+        <select name="classSegment" required>
+          <option value="">Select segment</option>
+          <option>Std 8-10</option>
+          <option>Std 10-12</option>
+        </select>
+        <input name="course" placeholder="Interested course (PVM / PCMB / PCB)" required />
+        <input name="email" type="email" placeholder="Email" required />
+        <button type="submit">Submit Inquiry</button>
+      </form>
+      <p id="inquiry-status"></p>
+    </section>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
